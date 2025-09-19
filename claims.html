@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claims - Labor Rights</title>
+    <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Claims Information</h1>
+        <a href="/">Back to Home</a>
+    </header>
+    <section>
+        <h2>How to File a Claim</h2>
+        <p>Learn about the process to file a claim for unfair wages, wrongful termination, or other labor issues:</p>
+        <ul>
+            <li>Gather Evidence: Collect all relevant documentation related to your claim.</li>
+            <li>Contact Your Employer: Discuss the issue with your employer before filing a formal claim.</li>
+            <li>File a Formal Claim: Submit your claim to the appropriate labor authority or legal advisor.</li>
+        </ul>
+    </section>
+
+    <h2>File a Claim</h2>
+    <form id="claims-form" action="/submit-claim" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br>
+
+        <label for="claim-type">Type of Claim:</label>
+        <select id="claim-type" name="claim-type" required>
+            <option value="wage-dispute">Wage Dispute</option>
+            <option value="overtime">Overtime</option>
+            <option value="benefits">Benefits</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+
+        <label for="description">Claim Description:</label>
+        <textarea id="description" name="description" rows="5" required></textarea>
+        <br>
+
+        <label for="evidence">Upload Evidence (if any):</label>
+        <input type="file" id="evidence" name="evidence">
+        <br>
+
+        <button type="submit">Submit Claim</button>
+    </form>
+</section>
+    <section>
+        <h2>How to File a Claim</h2>
+        <p>Learn about the process to file a claim for unfair wages, wrongful termination, or other labor issues:</p>
+        <ul>
+            <li>Gather Evidence: Collect all relevant documentation related to your claim.</li>
+            <li>Contact Your Employer: Discuss the issue with your employer before filing a formal claim.</li>
+            <li>File a Formal Claim: Submit your claim to the appropriate labor authority or legal advisor.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>For further assistance, contact our support team or seek legal advice.</p>
+    </footer>
+</body>
+</html>

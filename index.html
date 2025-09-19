@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Labor Rights</title>
+    <link rel="stylesheet" href="/public/styles.css"> <!-- Link to your external CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+       
+    <script src="scripts.js" defer></script> <!-- External JS file -->
+</head>
+<body>
+    <header>
+        <h1>LABOUROUTE</h1>
+        <nav class="horizontal-nav">
+            <a href="wages.html" class="nav-item">
+                <i class="fas fa-dollar-sign"></i> <!-- Wages Icon -->
+                Wages Tracker
+            </a>
+            <a href="claims.html" class="nav-item">
+                <i class="fas fa-file-alt"></i> <!-- Claims Icon -->
+                Claims
+            </a>
+            <a href="support.html" class="nav-item">
+                <i class="fas fa-headset"></i> <!-- Support Icon -->
+                Support
+            </a>
+            <a href="contact.html" class="nav-item">
+                <i class="fas fa-phone-alt"></i> <!-- Contact Icon -->
+                Contact Us
+            </a>
+            <a href="#" class="nav-item" id="loginBtn">
+                <i class="fas fa-sign-in-alt"></i> <!-- Login Icon -->
+                Login
+            </a>
+            <a href="#" class="nav-item" id="signupBtn">
+                <i class="fas fa-user-plus"></i> <!-- Signup Icon -->
+                Signup
+            </a>
+        </nav>
+    </header>
+    
+
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>A HELPING HAND FOR LABOURS,ANYTIME,ANYWHERE</h1>
+        <p>Helping labours file claim and get support in just one click-fast and free ,at their fingertips</p>
+      
+    </div>
+    <section class="description">
+        <h2>About Labouroute Portal</h2>
+        <p>This portal aims to make the life of workmen, management, trade unions, and other stakeholders smooth by making the system more user-friendly, transparent, and efficient through online documentation, centralized monitoring, and reducing disposal time. LABOUROUTE gives a single online platform for raising grievances related to various employment and service conditions.</p>
+        <ol>
+            <li>Dismissal / Illegal Termination</li>
+            <li>Delay in Payments</li>
+            <li>Unauthorized Deductions</li>
+            <li>Non-payment of Maternity Benefits</li>
+            <li>Non-payment of Minimum Wage</li>
+            <li>Non-payment of Overtime Allowance</li>
+            <li>Non-payment of Gratuity</li>
+            <li>Non-payment of Bonus</li>
+            <li>Other Legal Dues and Complaints</li>
+        </ol>
+    </section>
+
+    <!-- News Flash Section -->
+    <div class="news-flashing">
+        <marquee>Latest News: We are now accepting complaints regarding non-payment of overtime and minimum wages. Please file your grievances at the earliest.</marquee>
+    </div>
+</div>
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeLoginModal">&times;</span>
+            <h2>Login</h2>
+            <form action="/login" method="POST">
+                <label for="loginUsername">Username:</label>
+                <input type="text" id="loginUsername" name="username" required>
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" name="password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeSignupModal">&times;</span>
+            <h2>Signup</h2>
+            <form action="/signup" method="POST">
+                <label for="signupUsername">Username:</label>
+                <input type="text" id="signupUsername" name="username" required>
+                <label for="signupPassword">Password:</label>
+                <input type="password" id="signupPassword" name="password" required>
+                <button type="submit">Signup</button>
+            </form>
+        </div>
+    </div>
+
+   
+
+    
+</body>
+</html>

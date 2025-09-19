@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wages and Overtime - Labor Rights</title>
+    <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Wages and Overtime Tracker</h1>
+        <a href="index.html">Back to Home</a>
+    </header>
+
+    <section class="wages-section">
+        <!-- Icon for Wages Tracker -->
+        <div class="icon-container">
+            <img src="/public/icons/money.webp" alt="Money Icon" class="icon">
+        </div>
+
+        <h2>Know Your Rights Regarding Wages and Overtime</h2>
+        <p>As a worker, you have the right to a fair wage. Here's a summary of minimum wage laws, overtime pay, and other rights related to compensation:</p>
+        <ul>
+            <li>Minimum Wage: You are entitled to at least the legally mandated minimum wage.</li>
+            <li>Overtime Pay: You should receive additional pay for hours worked beyond the standard workweek.</li>
+            <li>Wage Deductions: Deductions from wages are only allowed in specific circumstances (e.g., taxes).</li>
+        </ul>
+
+        <!-- Wage Submission Form -->
+        <section class="form-section">
+            <h2>Track Your Wages and Overtime</h2>
+            <form id="wage-form" action="/submit-wage" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+                <label for="wage">Hourly Wage:</label>
+                <input type="number" id="wage" name="wage" step="0.01" required>
+                <br>
+                <label for="overtime">Overtime Hours (if applicable):</label>
+                <input type="number" id="overtime" name="overtime" min="0">
+                <br>
+                <label for="overtime-rate">Overtime Rate (if applicable):</label>
+                <input type="number" id="overtime-rate" name="overtime-rate" step="0.01">
+                <br>
+                <label for="deductions">Deductions (if any):</label>
+                <textarea id="deductions" name="deductions" rows="4" placeholder="Describe any deductions, if applicable..."></textarea>
+                <br>
+                <label for="comments">Additional Comments:</label>
+                <textarea id="comments" name="comments" rows="4" placeholder="Add any additional comments..."></textarea>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </section>
+
+    <footer>
+        <p>For more information, visit the official labor department website or seek legal advice.</p>
+    </footer>
+</body>
+</html>

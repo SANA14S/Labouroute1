@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Labor Rights</title>
+    <link rel="stylesheet" href="/public/styles.css"> <!-- Link to your external CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="scripts.js" defer></script> <!-- External JS file -->
+</head>
+<body>
+    <header>
+        <h1>Labor Rights Portal</h1>
+        <nav class="horizontal-nav">
+            <a href="wages.html" class="nav-item">Wages</a>
+            <a href="claims.html" class="nav-item">Claims</a>
+            <a href="support.html" class="nav-item">Support</a>
+            <a href="contact.html" class="nav-item">Contact Us</a>
+            <a href="#" class="nav-item" id="loginBtn">Login</a>
+            <a href="#" class="nav-item" id="signupBtn">Signup</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Welcome to the Labor Rights Portal</h1>
+        <p>Empowering workers with the information they need.</p>
+        <a href="contact.html" class="button">Contact Us</a>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeLoginModal">&times;</span>
+            <h2>Login</h2>
+            <form action="/login" method="POST">
+                <label for="loginUsername">Username:</label>
+                <input type="text" id="loginUsername" name="username" required>
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" name="password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeSignupModal">&times;</span>
+            <h2>Signup</h2>
+            <form action="/signup" method="POST">
+                <label for="signupUsername">Username:</label>
+                <input type="text" id="signupUsername" name="username" required>
+                <label for="signupPassword">Password:</label>
+                <input type="password" id="signupPassword" name="password" required>
+                <button type="submit">Signup</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Our Mission</h2>
+            <p>Our mission is to provide comprehensive support and resources to workers and laborers, ensuring their rights and needs are addressed effectively.</p>
+        </section>
+    </div>
+    <div id="chatbox-container">
+        <div id="chatbox-header">
+            <span>Chatbot</span>
+            <button id="close-btn">X</button>
+        </div>
+        <div id="chatbox-body">
+            <div id="messages"></div>
+        </div>
+        <input type="text" id="user-input" placeholder="Type a message..." />
+        <button id="send-btn">Send</button>
+    </div>
+
+    <script src="chatbox.js"></script>
+
+    <footer>
+        <p>&copy; 2024 Labor Rights Portal | <a href="contact.html">Contact Us</a></p>
+    </footer>
+</body>
+</html>

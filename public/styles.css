@@ -1,0 +1,427 @@
+
+body {
+     
+   
+    font-family: 'Roboto', roboto;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Navigation Bar */
+.horizontal-nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.horizontal-nav a {
+    color: rgb(253, 254, 252);
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.horizontal-nav a:hover {
+    background-color: #2a9d8f;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #007bff;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero .button {
+    background-color:  #2a9d8f;
+    color: white;
+    padding: 10px 20px;
+
+    border-radius: 5px;
+    
+}
+
+.hero .button:hover {
+    background-color:  #2a9d8f;
+}
+
+/* Modal */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    overflow: auto;
+    transition: all 0.3s ease;
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+}
+
+/* Close Button */
+.close-btn {
+    color: #aaa;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    float: right;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+}
+
+/* Input Fields and Submit Button */
+input[type="text"],
+input[type="password"],
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #007bff;
+}
+
+/* Modal Open Class */
+.modal-open {
+    overflow: hidden;
+}
+/* Basic CSS for the navbar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar styles */
+.horizontal-nav {
+    background-color:#3498db;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: rgb(13, 12, 12);
+    font-size: 16px;
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px;
+}
+
+.nav-item i {
+    font-size: 24px; /* Icon size */
+    margin-bottom: 5px; /* Space between icon and text */
+}
+
+.nav-item:hover {
+    background-color:#007bff;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    background-color: #fdfaf7;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.button {
+    background-color:#007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color:#007bff;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 400px;
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #2a9d8f;
+    color: white;
+    padding: 10px;
+}
+/* Hero Section */
+.hero {
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 50px 20px;
+    color: #333; /* Set default text color */
+}
+
+.hero h1 {
+    text-align: center;
+    font-size: 46px;
+    margin: 0;
+    color: #726e6a; /* Set color for the h1 text */
+}
+
+.hero p {
+    text-align: center;
+    font-size: 20px;
+    margin: 10px 0;
+    color: #726e6a; /* Set color for the paragraph text */
+}
+/* Header Styles */
+header {
+    text-align: center; /* Center align the title */
+    background-color: #d3b93b; /* You can change this to any background color */
+    padding: 20px 0; /* Add some padding to the top and bottom */
+    color: #ffffff; /* Change the text color to white */
+}
+
+/* Title inside the header */
+header h1 {
+    font-size: 48px; /* Make the title larger */
+    margin: 0; /* Remove any default margins */
+     color: #f8f9fa;
+     background-color: #d3b93b;
+ 
+        font-family: 'Roboto', sans-serif;
+    
+    
+    font-weight: bold; /* Make the text bold */
+}
+/* Example CSS for form styling */
+form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background-color:  #2a9d8f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form button:hover {
+    background-color:   #2a9d8f;
+}
+/* Global Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #d3b93b;
+}
+
+a:hover {
+    color: #45a049;
+}
+
+/* Header Styling */
+header {
+    background-color: #d3b93b ;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+header a {
+    color: white;
+    font-size: 1em;
+}
+
+header a:hover {
+    color: #f9f9f9;
+}
+
+.hero {
+ 
+    margin-top: 120px; 
+    justify-content: center;
+    align-items: center;
+    
+    background: url('icons/d3af63945301cf78d8bfdbcdf9155cda.png') no-repeat center center/cover;
+    color: white;
+    height: 500px;
+        position: relative;
+         
+        height: 120vh; /* Ensure full screen height */
+    
+        text-align: left;
+        padding: 10px;
+        background-position: top center; /* Position image at the top */
+    }
+
+
+/* Description Section */
+.description {
+    position: absolute;
+    top: 500px; /* Adjust positioning as needed */
+    left: 10%;
+    right: 10%;
+    background: rgba(87, 87, 87, 0.6); /* Semi-transparent background */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.description h2 {
+    font-size: 2.5em;
+    color: white;
+}
+
+.description p {
+    font-size: 1.2em;
+    color: white;
+}
+
+.description ol {
+    list-style-type: decimal;
+    padding: 20px 20px;
+    color: white;
+}
+
+.description ol li {
+    font-size: 1.4em;
+}
+
+/* Hero Image Section */
+.hero-image img {
+    width: 50%; /* Adjust image size */
+    margin-top: 10px;
+}
+
+/* News Flash Section */
+.news-flashing {
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+marquee {
+    font-size: 1.5em;
+    color: white;
+    margin: 0;
+}
+
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #2a9d8f;
+    color: white;
+    padding: 20px 0;
+}
+
+footer a {
+    color: #2a9d8f;
+}
+
+footer a:hover {
+    color: #2a9d8f;
+}
